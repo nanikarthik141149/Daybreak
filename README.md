@@ -2,6 +2,14 @@
 
 Daybreak helps you keep social apps out of study and work hours. Set a weekly schedule or start a focus timer for 1 minute to 24 hours. Opening a selected app during a block returns you to the Android Home screen with a short, rotating reflection.
 
+## Screenshots
+
+| Weekly schedule | Custom duration | Active session |
+| :---: | :---: | :---: |
+| ![Weekdays selected from 09:00 to 17:00](screenshots/schedule.png) | ![Setting a 45-minute focus session](screenshots/custom.png) | ![Countdown with 24 minutes and 52 seconds remaining](screenshots/timer.png) |
+
+Rendered from the Daybreak 1.3 Android views in Robolectric with sample settings. Appearance varies by device.
+
 ## Set up
 
 1. Install Daybreak on Android 8 or newer.
